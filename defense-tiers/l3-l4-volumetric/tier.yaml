@@ -1,0 +1,3 @@
+tier_id: l3-l4-volumetric
+layer: L3-L4-Transport
+description: SYN flood cookies, UDP amplification throttling, and volumetric packet filtering

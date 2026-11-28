@@ -1,0 +1,4 @@
+flowchart LR
+    Burst["burst_multiplier"] --> Bounds{"1 <= burst <= 10?"}
+    Bounds -->|Yes| Ok["Valid Burst"]
+    Bounds -->|No| Err["Error"]

@@ -1,0 +1,3 @@
+tier_id: edge-anycast
+layer: L3-L4-Edge
+description: Anycast BGP edge absorption and flow scrubbing dispatch

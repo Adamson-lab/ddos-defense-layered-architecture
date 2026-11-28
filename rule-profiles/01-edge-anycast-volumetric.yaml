@@ -1,0 +1,10 @@
+rule_id: ddos-edge-001
+defense_tier: edge-anycast
+priority: 100
+mitigation_action: SCRUB
+rate_limit_rps: 500000
+burst_multiplier: 3
+syn_flood_protection: true
+waf_managed_rules: false
+origin_lock_enforced: false
+owner_team: network-edge

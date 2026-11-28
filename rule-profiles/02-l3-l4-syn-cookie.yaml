@@ -1,0 +1,10 @@
+rule_id: ddos-l3l4-002
+defense_tier: l3-l4-volumetric
+priority: 200
+mitigation_action: SYN_COOKIE
+rate_limit_rps: 250000
+burst_multiplier: 2
+syn_flood_protection: true
+waf_managed_rules: false
+origin_lock_enforced: false
+owner_team: network-edge

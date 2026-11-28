@@ -1,0 +1,23 @@
+flowchart TB
+    subgraph GovernancePlane["Config, Schema, and Policy"]
+        Cfg["config/ddos_defaults.json"]
+        Schema["schema/ddos_rule.schema.json"]
+        Doc["scripts/doctor.py"]
+        Rego["policies/ddos_defense.rego"]
+    end
+
+    subgraph TerraformPlane["Terraform Modules and Stack"]
+        M1["infra/modules/anycast-edge-tier"]
+        M2["infra/modules/volumetric-mitigation-tier"]
+        M3["infra/modules/l7-waf-ratelimit-tier"]
+        M4["infra/modules/origin-shield-tier"]
+        Stack["infra/stacks/layered-ddos-defense"]
+        M1 --> Stack
+        M2 --> Stack
+        M3 --> Stack
+        M4 --> Stack
+    end
+
+    Doc --> Cfg
+    Doc --> Schema
+    Rego -.->|"Policy rule reference"| M3

@@ -1,0 +1,5 @@
+flowchart LR
+    PR["Pull Request"] --> Doc["doctor.py"]
+    Doc --> Val["ddosctl.cli validate"]
+    Val --> Comp["ddosctl.cli compile"]
+    Comp --> Unit["unittest suite"]

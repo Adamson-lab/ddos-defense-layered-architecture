@@ -1,0 +1,4 @@
+flowchart LR
+    RPS["rate_limit_rps"] --> Bounds{"10 <= rps <= 1,000,000?"}
+    Bounds -->|Yes| Ok["Valid RPS"]
+    Bounds -->|No| Err["Error"]

@@ -1,0 +1,4 @@
+flowchart LR
+    Shield["Origin Shield"] --> Lock{"origin_lock_enforced == true?"}
+    Lock -->|Yes| AllowOrigin["Only Shield Path Allowed"]
+    Lock -->|No| Warn["Review Origin Exposure"]

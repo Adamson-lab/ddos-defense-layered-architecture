@@ -1,0 +1,3 @@
+flowchart LR
+    Mutate["Tamper seq or hash"] --> Verify["DdosAuditLedger.verify()"]
+    Verify --> Fail["Returns (False, reason)"]

@@ -1,0 +1,4 @@
+flowchart TB
+    Edge["Edge Tier"] --> Vol["L3/L4 Tier"]
+    Vol --> L7["L7 WAF Tier"]
+    L7 --> Orig["Origin Shield Tier"]

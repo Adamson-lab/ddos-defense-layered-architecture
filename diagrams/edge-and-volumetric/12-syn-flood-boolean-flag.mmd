@@ -1,0 +1,4 @@
+flowchart LR
+    Rule["syn_flood_protection"] --> Check{"true?"}
+    Check -->|Yes| Active["Enable SYN Protection"]
+    Check -->|No| Off["Disabled"]

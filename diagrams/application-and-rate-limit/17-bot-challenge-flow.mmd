@@ -1,0 +1,4 @@
+flowchart LR
+    Client["Suspicious Client"] --> Chal["BLOCK_CHALLENGE"]
+    Chal -->|Verified| Allow["Continue"]
+    Chal -->|Failed| Block["Blocked"]

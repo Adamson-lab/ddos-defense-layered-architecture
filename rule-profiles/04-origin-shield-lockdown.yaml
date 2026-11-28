@@ -1,0 +1,10 @@
+rule_id: ddos-origin-004
+defense_tier: origin-shield
+priority: 400
+mitigation_action: ALLOW_VERIFIED
+rate_limit_rps: 10000
+burst_multiplier: 2
+syn_flood_protection: false
+waf_managed_rules: true
+origin_lock_enforced: true
+owner_team: core-platform

@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Drafted
+    Drafted --> Validated: validate_ddos_rule() ok
+    Drafted --> Rejected: schema or bounds check fails
+    Validated --> Compiled: compile_ddos_rules() writes JSON & CSV
+    Compiled --> Audited: DdosAuditLedger.verify() ok
+    Rejected --> [*]
+    Audited --> [*]

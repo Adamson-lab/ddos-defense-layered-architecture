@@ -1,0 +1,3 @@
+tier_id: origin-shield
+layer: Origin-Boundary
+description: Origin allowlisting, mTLS origin verification, and failover shielding

@@ -1,0 +1,16 @@
+{
+  "active_controls": [
+    "waf_managed_rules",
+    "origin_lock_enforced"
+  ],
+  "burst_multiplier": 2,
+  "defense_tier": "origin-shield",
+  "mitigation_action": "ALLOW_VERIFIED",
+  "origin_lock_enforced": true,
+  "owner_team": "core-platform",
+  "priority": 400,
+  "rate_limit_rps": 10000,
+  "rule_id": "ddos-origin-004",
+  "syn_flood_protection": false,
+  "waf_managed_rules": true
+}

@@ -1,0 +1,5 @@
+flowchart TB
+    Stack["infra/stacks/layered-ddos-defense"] --> M1["anycast-edge-tier"]
+    Stack --> M2["volumetric-mitigation-tier"]
+    Stack --> M3["l7-waf-ratelimit-tier"]
+    Stack --> M4["origin-shield-tier"]

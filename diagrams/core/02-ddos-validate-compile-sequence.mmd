@@ -1,0 +1,16 @@
+sequenceDiagram
+    autonumber
+    participant Eng as Engineer or CI
+    participant CLI as ddosctl.cli
+    participant Ledger as DdosAuditLedger
+    participant Gen as generated/
+
+    Eng->>CLI: validate rule-profiles/*.yaml
+    alt Invalid tier, action, priority, rate_limit_rps, burst, or booleans
+        CLI-->>Eng: exit 1 with validation errors
+    else Valid layered DDoS defense rules
+        CLI->>Gen: write sorted tier JSON & ddos-policy-matrix.csv
+        CLI->>Ledger: append(compiled_ddos_rule)
+        Ledger-->>CLI: verified entry_hash
+        CLI-->>Eng: exit 0 with compilation summary
+    end

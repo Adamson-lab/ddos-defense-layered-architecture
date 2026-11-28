@@ -1,0 +1,8 @@
+flowchart LR
+    Yaml["rule-profiles/*.yaml"] --> Parser["parse_ddos_yaml"]
+    Parser --> Validator["validate_ddos_rule"]
+    Validator --> Controls["evaluate_rule_controls"]
+    Controls --> Compiler["compile_ddos_rules"]
+    Compiler --> TierJson["generated/<tier>/*.json"]
+    Compiler --> Csv["generated/unified-reports/ddos-policy-matrix.csv"]
+    Compiler --> Ledger["DdosAuditLedger"]

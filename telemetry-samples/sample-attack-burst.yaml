@@ -1,0 +1,4 @@
+sample_id: burst-syn-001
+observed_pps: 420000
+observed_rps: 38000
+target_tier: l3-l4-volumetric

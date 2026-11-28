@@ -1,0 +1,10 @@
+rule_id: ddos-l7-003
+defense_tier: l7-waf
+priority: 300
+mitigation_action: RATE_LIMIT
+rate_limit_rps: 25000
+burst_multiplier: 2
+syn_flood_protection: false
+waf_managed_rules: true
+origin_lock_enforced: false
+owner_team: edge-security

@@ -1,0 +1,4 @@
+flowchart LR
+    Req["HTTP/TLS Request"] --> Limiter["rate_limit_rps (10..1,000,000)"]
+    Limiter -->|Within Limit| Pass["Pass to WAF"]
+    Limiter -->|Exceeded| Throttle["RATE_LIMIT"]

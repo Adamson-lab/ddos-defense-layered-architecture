@@ -1,0 +1,5 @@
+rule_id,defense_tier,priority,mitigation_action,rate_limit_rps,burst_multiplier,syn_flood_protection,waf_managed_rules,origin_lock_enforced,owner_team,active_controls
+ddos-edge-001,edge-anycast,100,SCRUB,500000,3,True,False,False,network-edge,syn_flood_protection
+ddos-l3l4-002,l3-l4-volumetric,200,SYN_COOKIE,250000,2,True,False,False,network-edge,syn_flood_protection
+ddos-l7-003,l7-waf,300,RATE_LIMIT,25000,2,False,True,False,edge-security,waf_managed_rules
+ddos-origin-004,origin-shield,400,ALLOW_VERIFIED,10000,2,False,True,True,core-platform,waf_managed_rules|origin_lock_enforced

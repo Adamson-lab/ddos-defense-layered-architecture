@@ -1,0 +1,21 @@
+{
+  "allowed_tiers": [
+    "edge-anycast",
+    "l3-l4-volumetric",
+    "l7-waf",
+    "origin-shield"
+  ],
+  "allowed_actions": [
+    "SCRUB",
+    "SYN_COOKIE",
+    "RATE_LIMIT",
+    "BLOCK_CHALLENGE",
+    "ALLOW_VERIFIED"
+  ],
+  "min_rate_limit_rps": 10,
+  "max_rate_limit_rps": 1000000,
+  "min_burst_multiplier": 1,
+  "max_burst_multiplier": 10,
+  "min_priority": 1,
+  "max_priority": 1000
+}

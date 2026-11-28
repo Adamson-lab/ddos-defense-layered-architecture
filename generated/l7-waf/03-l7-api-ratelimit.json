@@ -1,0 +1,15 @@
+{
+  "active_controls": [
+    "waf_managed_rules"
+  ],
+  "burst_multiplier": 2,
+  "defense_tier": "l7-waf",
+  "mitigation_action": "RATE_LIMIT",
+  "origin_lock_enforced": false,
+  "owner_team": "edge-security",
+  "priority": 300,
+  "rate_limit_rps": 25000,
+  "rule_id": "ddos-l7-003",
+  "syn_flood_protection": false,
+  "waf_managed_rules": true
+}

@@ -1,0 +1,3 @@
+flowchart LR
+    Input["Rule JSON"] --> Rego["policies/ddos_defense.rego"]
+    Rego --> Decision["allow_rule"]

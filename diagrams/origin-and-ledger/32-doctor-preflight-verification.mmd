@@ -1,0 +1,4 @@
+flowchart LR
+    Doc["scripts/doctor.py"] --> Cfg["config/ddos_defaults.json"]
+    Doc --> Sch["schema/ddos_rule.schema.json"]
+    Doc --> Dir["rule-profiles/*.yaml"]

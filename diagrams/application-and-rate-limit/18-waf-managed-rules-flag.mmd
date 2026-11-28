@@ -1,0 +1,4 @@
+flowchart LR
+    Rule["waf_managed_rules"] --> Eval{"true?"}
+    Eval -->|Yes| Inspect["Inspect HTTP Signatures"]
+    Eval -->|No| Bypass["Signature Check Off"]

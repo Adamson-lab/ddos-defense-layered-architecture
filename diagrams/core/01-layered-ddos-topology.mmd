@@ -1,0 +1,23 @@
+flowchart TB
+    subgraph EdgeTier["Tier 1: Anycast Edge Scrubbing"]
+        Anycast["Anycast BGP Edge PoPs"]
+        Scrub["Scrubbing Dispatch (SCRUB)"]
+        Anycast --> Scrub
+    end
+
+    subgraph VolumetricTier["Tier 2: L3/L4 Volumetric Mitigation"]
+        Syn["SYN Cookies & Packet Filter"]
+        Scrub --> Syn
+    end
+
+    subgraph AppTier["Tier 3: L7 WAF & Rate Limiting"]
+        Waf["WAF Rules & Token Bucket Rate Limiter"]
+        Syn --> Waf
+    end
+
+    subgraph OriginTier["Tier 4: Origin Shield"]
+        Shield["Origin Shield & Verified Allowlist"]
+        Origin["Protected Origin Pool"]
+        Waf --> Shield
+        Shield --> Origin
+    end

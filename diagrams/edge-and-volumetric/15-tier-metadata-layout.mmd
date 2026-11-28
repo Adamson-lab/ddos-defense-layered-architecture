@@ -1,0 +1,4 @@
+flowchart TB
+    T1["edge-anycast-scrubbing"] --> T2["l3-l4-volumetric"]
+    T2 --> T3["l7-waf-bot-ratelimit"]
+    T3 --> T4["origin-shield-hardening"]

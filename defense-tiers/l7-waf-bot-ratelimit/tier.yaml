@@ -1,0 +1,3 @@
+tier_id: l7-waf
+layer: L7-Application
+description: HTTP/TLS request rate limiting, bot challenges, and WAF signature filtering
